@@ -21,11 +21,13 @@ exp1_boolean_min.vcd	VCD waveform dump generated during simulation
 
 ## Verilog Program
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/93181043-dd7c-489e-b5c0-4af986d8909d" />
 
 
 ## TestBench Program
 
 
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/85e8f5ba-993f-4124-8f05-192b51d043d4" />
 
 
 
@@ -85,6 +87,7 @@ and successfully implemented using Verilog HDL.
 
 ## OUTPUT
 
+<img width="1917" height="973" alt="Screenshot 2026-11-16 163015" src="https://github.com/user-attachments/assets/e8b3630a-cc7e-4fb6-8256-05e89b05fae0" />
 
 
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis.
